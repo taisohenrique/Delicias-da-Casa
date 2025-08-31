@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delícias de Casa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; border-radius: 16px; }
+
+    /* Navbar */
+    header {
+      position: fixed; top: 0; left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 30px;
+      border-bottom: 1px solid #eee;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    header nav { display: flex; flex-wrap: wrap; }
+    header nav a { margin: 0 10px; font-weight: 500; transition: 0.3s; }
+    header nav a:hover { color: #e63946; }
+    header .btn { background: #e63946; color: #fff; padding: 8px 18px; border-radius: 25px; font-weight: 600; }
+
+    /* Hero */
+    .hero {
+      padding: 120px 30px 60px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+      max-width: 1200px; margin: auto; align-items: center;
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: 900; line-height: 1.2; }
+    .hero p { margin: 15px 0; font-size: 1.1rem; color: #555; }
+    .hero .buttons { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero .btn-primary { background: #e63946; color: #fff; padding: 12px 22px; border-radius: 25px; font-weight: 700; }
+    .hero .btn-outline { border: 2px solid #e63946; padding: 10px 20px; border-radius: 25px; font-weight: 700; color: #e63946; }
+
+    /* Seções */
+    section { padding: 80px 20px; max-width: 1200px; margin: auto; }
+    section h2 { font-size: 2rem; font-weight: 900; margin-bottom: 20px; text-align: center; }
+
+    /* Cardápio */
+    #menu img {
+      border-radius: 20px;
+      max-width: 1000px;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+      margin: auto;
+    }
+
+    /* Galeria */
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+
+    /* Depoimentos */
+    .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .testimonial { background: #fafafa; padding: 20px; border-radius: 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .testimonial p { font-style: italic; color: #555; }
+
+    /* Sobre */
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .about p { margin-bottom: 15px; }
+
+    /* Contato */
+    .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .contact iframe { width: 100%; height: 300px; border-radius: 16px; border: none; }
+
+    /* Rodapé */
+    footer { background: #111; color: #eee; text-align: center; padding: 20px; font-size: 0.9rem; }
+
+    /* Responsivo */
+    @media (max-width: 1024px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .about, .contact { grid-template-columns: 1fr; }
+      .hero img { margin: auto; }
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; align-items: flex-start; }
+      header nav { margin-top: 10px; flex-wrap: wrap; }
+      .hero h1 { font-size: 1.8rem; }
+      section h2 { font-size: 1.6rem; }
+      #menu img { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo"><strong>Delícias de Casa</strong></div>
+    <a href="https://wa.me/5598984432460" target="_blank" class="btn">FAÇA SEU PEDIDO</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Sabor caseiro com qualidade profissional.</h1>
+      <p>Comida feita com carinho que lembra o sabor caseiro</p>
+      <div class="buttons">
+        <a href="https://wa.me/5598984432460" target="_blank" class="btn-primary">Fazer Pedido</a>
+        <a href="#menu" class="btn-outline">Ver Cardápio</a>
+      </div>
+    </div>
+    <div>
+      <img src="FRENTE.jpg" alt="Pratos caseiros">
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section id="menu">
+    <h2>Cardápio</h2>
+    <img src="CARDAPIO.jpg" alt="Cardápio Delícias de Casa">
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria">
+    <h2>Delivery</h2>
+    <div class="gallery">
+      <img src="malmita.jpg" alt="Entrega de marmita">
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section>
+    <h2>QUEM JÁ PROVOU DIZ</h2>
+    <div class="testimonials">
+      <div class="testimonial"><p>“Comida deliciosa e entrega rápida!”</p><strong>- ITALO IGOR</strong></div>
+      <div class="testimonial"><p>“Atendimento muito bom e porções generosas.”</p><strong>- TASSIO HENRIQUE </strong></div>
+      <div class="testimonial"><p>“Comida muito boa, parabéns às cozinheiras.”</p><strong>- ISABEL TRINDADE</strong></div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="about">
+    <div>
+      <h2>QUEM SOMOS</h2>
+      <p>Criamos nosso restaurante pensando em melhor atender o cliente e claro trazer a melhor comida de toda a região!</p>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contact">
+    <div>
+      <h2>Peça já</h2>
+      <p>Entre em contato pelo WhatsApp ou visite nosso Instagram.</p>
+      <p><strong>📍 Endereço:</strong> Centro, Santa Luzia do Paruá - MA</p>
+      <p><strong>📞 WhatsApp:</strong> <a href="https://wa.me/5598984432460" target="_blank">Clique aqui</a></p>
+      <p><strong>📷 Instagram:</strong> <a href="https://instagram.com/" target="_blank">@deliciasdecasa</a></p>
+    </div>
+    <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3985.878641201184!2d-45.7796205!3d-2.5464036000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x92b3905c9084f073%3A0x642f402f7367b9d0!2sR.%20do%20Passeio%2C%20Santa%20Luzia%20do%20Paru%C3%A1%20-%20MA%2C%2065272-000!5e0!3m2!1spt-BR!2sbr!4v1756674805432!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    © 2025 BlackBelt-Apex. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
